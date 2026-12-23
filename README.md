@@ -1,5 +1,11 @@
 # Earthquake Damage Grade Prediction Using Machine Learning
 
+<p align="center">
+  <img src="Earthquake.jpeg" 
+       alt="Earthquake Damage Prediction Project"
+       width="800">
+</p>
+
 ## Project Overview
 
 This project uses Machine Learning to predict earthquake-related building damage grades based on building characteristics.
